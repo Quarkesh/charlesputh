@@ -2,8 +2,8 @@ from instagrapi import Client
 import time
 import os
 
-USERNAME = "gabe_owners_67"
-PASSWORD = "gabeownDIHH"
+USERNAME = os.getenv("IG_USERNAME")
+PASSWORD = os.getenv("IG_PASSWORD")
 TARGET = "charlieputh"
 
 cl = Client()
